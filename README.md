@@ -12,4 +12,4 @@ ouvrir index.html dans un navigateur
 
 ## auteur
 
-Prenom nom - Promo 2026
+Anais Amirouche - Promo 2026
